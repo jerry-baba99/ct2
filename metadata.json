@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Surprise",
+  "description": "An elegant, password-protected interactive birthday surprise containing beautiful custom sliders, custom year accumulator up to 23 years, and an automated typing love letters module.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
